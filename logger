@@ -1,0 +1,6 @@
+<?php
+$ip = $_SERVER['REMOTE_ADDR']; // Captura la IP del visitante
+$file = fopen("log.txt", "a");
+fwrite($file, "IP: " . $ip . " - Fecha: " . date("Y-m-d H:i:s") . "\n");
+fclose($file);
+?>

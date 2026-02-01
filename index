@@ -1,0 +1,9 @@
+
+<body>
+  <p>you are a idiot</p>
+</body>
+<script>
+  window.onload = function() {
+    fetch('logger.php'); // Llama al archivo PHP sin recargar la página
+  };
+</script>
